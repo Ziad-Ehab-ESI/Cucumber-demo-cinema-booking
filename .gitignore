@@ -1,0 +1,20 @@
+# Maven build output (regenerated on every run)
+target/
+
+# Eclipse project files (the project is imported as a Maven project)
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA and VS Code
+.idea/
+*.iml
+.vscode/
+
+# Compiled files and logs
+*.class
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
