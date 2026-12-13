@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.cinema.RunCucumberTest" time="1.088" tests="34" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="26"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\DELL\eclipse-workspace\cinema-booking\target\test-classes;C:\Users\DELL\eclipse-workspace\cinema-booking\target\classes;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-java\8.1.0\cucumber-java-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-core\8.1.0\cucumber-core-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-gherkin\8.1.0\cucumber-gherkin-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-gherkin-messages\8.1.0\cucumber-gherkin-messages-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\gherkin\43.0.0\gherkin-43.0.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\messages\35.0.0\messages-35.0.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\messages-ndjson\0.6.0\messages-ndjson-0.6.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\pretty-formatter\4.3.0\pretty-formatter-4.3.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\query\16.4.0\query-16.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\teamcity-formatter\0.5.0\teamcity-formatter-0.5.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\testng-xml-formatter\0.11.0\testng-xml-formatter-0.11.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\usage-formatter\0.4.0\usage-formatter-0.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\tag-expressions\11.2.0\tag-expressions-11.2.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-expressions\20.2.0\cucumber-expressions-20.2.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-json-formatter\0.5.0\cucumber-json-formatter-0.5.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\datatable\8.1.0\datatable-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-plugin\8.1.0\cucumber-plugin-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\docstring\8.1.0\docstring-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\html-formatter\24.4.0\html-formatter-24.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\junit-xml-formatter\0.17.0\junit-xml-formatter-0.17.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\ci-environment\15.1.0\ci-environment-15.1.0.jar;C:\Users\DELL\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\DELL\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-junit-platform-engine\8.1.0\cucumber-junit-platform-engine-8.1.0.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite\6.1.3\junit-platform-suite-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite-api\6.1.3\junit-platform-suite-api-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite-engine\6.1.3\junit-platform-suite-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-launcher\6.1.3\junit-platform-launcher-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\tools\jackson\core\jackson-databind\3.3.0\jackson-databind-3.3.0.jar;C:\Users\DELL\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.23\jackson-annotations-2.23.jar;C:\Users\DELL\.m2\repository\tools\jackson\core\jackson-core\3.3.0\jackson-core-3.3.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="26"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-26.0.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\DELL\AppData\Local\Temp\surefire10601652405589105648\surefirebooter-20261212211021260_3.jar C:\Users\DELL\AppData\Local\Temp\surefire10601652405589105648 2026-12-12T21-10-20_872-jvmRun1 surefire-20261212211021260_1tmp surefire_0-20261212211021260_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\DELL\eclipse-workspace\cinema-booking\target\test-classes;C:\Users\DELL\eclipse-workspace\cinema-booking\target\classes;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-java\8.1.0\cucumber-java-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-core\8.1.0\cucumber-core-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-gherkin\8.1.0\cucumber-gherkin-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-gherkin-messages\8.1.0\cucumber-gherkin-messages-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\gherkin\43.0.0\gherkin-43.0.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\messages\35.0.0\messages-35.0.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\messages-ndjson\0.6.0\messages-ndjson-0.6.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\pretty-formatter\4.3.0\pretty-formatter-4.3.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\query\16.4.0\query-16.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\teamcity-formatter\0.5.0\teamcity-formatter-0.5.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\testng-xml-formatter\0.11.0\testng-xml-formatter-0.11.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\usage-formatter\0.4.0\usage-formatter-0.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\tag-expressions\11.2.0\tag-expressions-11.2.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-expressions\20.2.0\cucumber-expressions-20.2.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-json-formatter\0.5.0\cucumber-json-formatter-0.5.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\datatable\8.1.0\datatable-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-plugin\8.1.0\cucumber-plugin-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\docstring\8.1.0\docstring-8.1.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\html-formatter\24.4.0\html-formatter-24.4.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\junit-xml-formatter\0.17.0\junit-xml-formatter-0.17.0.jar;C:\Users\DELL\.m2\repository\io\cucumber\ci-environment\15.1.0\ci-environment-15.1.0.jar;C:\Users\DELL\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\DELL\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\DELL\.m2\repository\io\cucumber\cucumber-junit-platform-engine\8.1.0\cucumber-junit-platform-engine-8.1.0.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-engine\6.1.3\junit-platform-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-commons\6.1.3\junit-platform-commons-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite\6.1.3\junit-platform-suite-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite-api\6.1.3\junit-platform-suite-api-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-suite-engine\6.1.3\junit-platform-suite-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\platform\junit-platform-launcher\6.1.3\junit-platform-launcher-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter\6.1.3\junit-jupiter-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.1.3\junit-jupiter-api-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.1.3\junit-jupiter-params-6.1.3.jar;C:\Users\DELL\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.1.3\junit-jupiter-engine-6.1.3.jar;C:\Users\DELL\.m2\repository\tools\jackson\core\jackson-databind\3.3.0\jackson-databind-3.3.0.jar;C:\Users\DELL\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.23\jackson-annotations-2.23.jar;C:\Users\DELL\.m2\repository\tools\jackson\core\jackson-core\3.3.0\jackson-core-3.3.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\DELL"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-26.0.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\DELL\eclipse-workspace\cinema-booking"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\DELL\AppData\Local\Temp\surefire10601652405589105648\surefirebooter-20261212211021260_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="26.0.1+8-34"/>
+    <property name="user.name" value="DELL"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\DELL\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\DELL\AppData\Local\Temp\"/>
+    <property name="java.version" value="26.0.1"/>
+    <property name="user.dir" value="C:\Users\DELL\eclipse-workspace\cinema-booking"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-26.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;C:\Users\DELL\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\DELL\AppData\Local\Programs\Python\Python311\;C:\Users\DELL\AppData\Local\Microsoft\WindowsApps;C:\Users\DELL\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\DELL\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\DELL\.lmstudio\bin;C:\Users\DELL\Downloads\apache-maven-3.10.3\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="26.0.1+8-34"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="70.0"/>
+  </properties>
+  <testcase name="Happy path - a booking is paid and then used at the entrance" classname="RunCucumberTest" time="0.133">
+    <system-out><![CDATA[
+&amp#27;[1mScenario:&amp#27;[22m Happy path - a booking is paid and then used at the entrance &amp#27;[90m# classpath:features/booking_lifecycle.feature:15&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m             &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mCREATED&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"pay"&amp#27;[22m is performed&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"use"&amp#27;[22m is performed&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1: Valid transition - pay in state CREATED leads to PAID" classname="RunCucumberTest" time="0.008">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Valid transition - pay in state CREATED leads to PAID &amp#27;[90m# classpath:features/booking_lifecycle.feature:29&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m              &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCREATED&amp#27;[22m&amp#27;[39m                               &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"pay"&amp#27;[22m is performed&amp#27;[39m                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2: Valid transition - cancel in state CREATED leads to CANCELLED" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Valid transition - cancel in state CREATED leads to CANCELLED &amp#27;[90m# classpath:features/booking_lifecycle.feature:30&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                      &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCREATED&amp#27;[22m&amp#27;[39m                                       &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"cancel"&amp#27;[22m is performed&amp#27;[39m                                       &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                        &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3: Valid transition - use in state PAID leads to USED" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Valid transition - use in state PAID leads to USED &amp#27;[90m# classpath:features/booking_lifecycle.feature:31&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m           &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                               &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"use"&amp#27;[22m is performed&amp#27;[39m                               &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4: Valid transition - cancel in state PAID leads to CANCELLED" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Valid transition - cancel in state PAID leads to CANCELLED &amp#27;[90m# classpath:features/booking_lifecycle.feature:32&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                   &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                                       &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"cancel"&amp#27;[22m is performed&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe booking status is &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIs(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1: Invalid transition - use is refused in state CREATED" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - use is refused in state CREATED                 &amp#27;[90m# classpath:features/booking_lifecycle.feature:42&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                             &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCREATED&amp#27;[22m&amp#27;[39m                                              &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"use"&amp#27;[22m is performed&amp#27;[39m                                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot use a booking that is CREATED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mCREATED&amp#27;[22m&amp#27;[39m                                            &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2: Invalid transition - pay is refused in state PAID" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - pay is refused in state PAID                     &amp#27;[90m# classpath:features/booking_lifecycle.feature:43&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                              &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"pay"&amp#27;[22m is performed&amp#27;[39m                                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot pay for a booking that is PAID"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mPAID&amp#27;[22m&amp#27;[39m                                                &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3: Invalid transition - pay is refused in state USED" classname="RunCucumberTest" time="0.011">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - pay is refused in state USED                     &amp#27;[90m# classpath:features/booking_lifecycle.feature:44&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                              &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"pay"&amp#27;[22m is performed&amp#27;[39m                                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot pay for a booking that is USED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                                &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4: Invalid transition - use is refused in state USED" classname="RunCucumberTest" time="0.009">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - use is refused in state USED                 &amp#27;[90m# classpath:features/booking_lifecycle.feature:45&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                          &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                              &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"use"&amp#27;[22m is performed&amp#27;[39m                                              &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot use a booking that is USED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                            &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.5: Invalid transition - cancel is refused in state USED" classname="RunCucumberTest" time="0.012">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - cancel is refused in state USED                 &amp#27;[90m# classpath:features/booking_lifecycle.feature:46&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                             &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"cancel"&amp#27;[22m is performed&amp#27;[39m                                              &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot cancel a booking that is USED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mUSED&amp#27;[22m&amp#27;[39m                                               &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.6: Invalid transition - pay is refused in state CANCELLED" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - pay is refused in state CANCELLED                     &amp#27;[90m# classpath:features/booking_lifecycle.feature:47&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                   &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                                  &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"pay"&amp#27;[22m is performed&amp#27;[39m                                                       &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot pay for a booking that is CANCELLED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                                &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.7: Invalid transition - use is refused in state CANCELLED" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - use is refused in state CANCELLED                 &amp#27;[90m# classpath:features/booking_lifecycle.feature:48&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                               &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                              &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"use"&amp#27;[22m is performed&amp#27;[39m                                                   &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot use a booking that is CANCELLED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                            &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.8: Invalid transition - cancel is refused in state CANCELLED" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m Invalid transition - cancel is refused in state CANCELLED                 &amp#27;[90m# classpath:features/booking_lifecycle.feature:49&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma new booking for seat &amp#27;[1m"F7"&amp#27;[22m at a price of &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                  &amp#27;[90m# com.cinema.steps.BookingSteps.aNewBookingForSeatAtAPriceOf(java.lang.String,double)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22mthe booking is in state &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                                 &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingIsInState(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe action &amp#27;[1m"cancel"&amp#27;[22m is performed&amp#27;[39m                                                   &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsPerformed(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe action is refused with the message &amp#27;[1m"Cannot cancel a booking that is CANCELLED"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.BookingSteps.theActionIsRefusedWithTheMessage(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe booking status is still &amp#27;[1mCANCELLED&amp#27;[22m&amp#27;[39m                                               &amp#27;[90m# com.cinema.steps.BookingSteps.theBookingStatusIsStill(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1: R1: student card yes, Monday at 14:00 gives 25% off" classname="RunCucumberTest" time="0.022">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R1: student card yes, Monday at 14:00 gives 25% off &amp#27;[90m# classpath:features/discounts.feature:23&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1myes&amp#27;[22m&amp#27;[39m                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mMonday&amp#27;[22m at &amp#27;[1m14:00&amp#27;[22m&amp#27;[39m     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m25&amp#27;[22m%&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m75.00&amp#27;[22m&amp#27;[39m                                        &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2: R2: student card yes, Monday at 20:00 gives 20% off" classname="RunCucumberTest" time="0.009">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R2: student card yes, Monday at 20:00 gives 20% off &amp#27;[90m# classpath:features/discounts.feature:24&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1myes&amp#27;[22m&amp#27;[39m                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mMonday&amp#27;[22m at &amp#27;[1m20:00&amp#27;[22m&amp#27;[39m     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m20&amp#27;[22m%&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m80.00&amp#27;[22m&amp#27;[39m                                        &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3: R3: student card yes, Saturday at 14:00 gives 10% off" classname="RunCucumberTest" time="0.008">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R3: student card yes, Saturday at 14:00 gives 10% off &amp#27;[90m# classpath:features/discounts.feature:25&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                            &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1myes&amp#27;[22m&amp#27;[39m                            &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mSaturday&amp#27;[22m at &amp#27;[1m14:00&amp#27;[22m&amp#27;[39m     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m10&amp#27;[22m%&amp#27;[39m                                      &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m90.00&amp#27;[22m&amp#27;[39m                                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4: R4: student card yes, Saturday at 20:00 gives 0% off" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R4: student card yes, Saturday at 20:00 gives 0% off &amp#27;[90m# classpath:features/discounts.feature:26&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                           &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1myes&amp#27;[22m&amp#27;[39m                           &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mSaturday&amp#27;[22m at &amp#27;[1m20:00&amp#27;[22m&amp#27;[39m    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m0&amp#27;[22m%&amp#27;[39m                                      &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                        &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.5: R5: student card no, Monday at 14:00 gives 10% off" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R5: student card no, Monday at 14:00 gives 10% off &amp#27;[90m# classpath:features/discounts.feature:27&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1mno&amp#27;[22m&amp#27;[39m                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mMonday&amp#27;[22m at &amp#27;[1m14:00&amp#27;[22m&amp#27;[39m    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m10&amp#27;[22m%&amp#27;[39m                                   &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m90.00&amp#27;[22m&amp#27;[39m                                       &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.6: R6: student card no, Monday at 20:00 gives 0% off" classname="RunCucumberTest" time="0.004">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R6: student card no, Monday at 20:00 gives 0% off &amp#27;[90m# classpath:features/discounts.feature:28&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                        &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1mno&amp#27;[22m&amp#27;[39m                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mMonday&amp#27;[22m at &amp#27;[1m20:00&amp#27;[22m&amp#27;[39m   &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m0&amp#27;[22m%&amp#27;[39m                                   &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.7: R7: student card no, Saturday at 14:00 gives 10% off" classname="RunCucumberTest" time="0.005">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R7: student card no, Saturday at 14:00 gives 10% off &amp#27;[90m# classpath:features/discounts.feature:29&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                           &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1mno&amp#27;[22m&amp#27;[39m                            &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mSaturday&amp#27;[22m at &amp#27;[1m14:00&amp#27;[22m&amp#27;[39m    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m10&amp#27;[22m%&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m90.00&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.8: R8: student card no, Saturday at 20:00 gives 0% off" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+&amp#27;[1mScenario Outline:&amp#27;[22m R8: student card no, Saturday at 20:00 gives 0% off &amp#27;[90m# classpath:features/discounts.feature:30&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                          &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe customer has a student card: &amp#27;[1mno&amp#27;[22m&amp#27;[39m                           &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerHasAStudentCard(java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a show on &amp#27;[1mSaturday&amp#27;[22m at &amp#27;[1m20:00&amp#27;[22m&amp#27;[39m   &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForAShowOnAt(java.lang.String,java.lang.String)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe extra discount is &amp#27;[1m0&amp#27;[22m%&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theExtraDiscountIs(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mAnd &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                       &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1: A customer aged 6 pays 50.00" classname="RunCucumberTest" time="0.007">
+    <system-out><![CDATA[
+@pricing @ep @smoke
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 6 pays 50.00                  &amp#27;[90m# classpath:features/ticket_pricing.feature:22&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m6&amp#27;[22m&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m50.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2: A customer aged 30 pays 100.00" classname="RunCucumberTest" time="0.003">
+    <system-out><![CDATA[
+@pricing @ep @smoke
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 30 pays 100.00                &amp#27;[90m# classpath:features/ticket_pricing.feature:23&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m30&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3: A customer aged 90 pays 70.00" classname="RunCucumberTest" time="0.005">
+    <system-out><![CDATA[
+@pricing @ep @smoke
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 90 pays 70.00                 &amp#27;[90m# classpath:features/ticket_pricing.feature:24&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m90&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m70.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.1: A customer aged 0 pays 50.00" classname="RunCucumberTest" time="0.004">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 0 pays 50.00                  &amp#27;[90m# classpath:features/ticket_pricing.feature:29&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m0&amp#27;[22m&amp#27;[39m                                     &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m50.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.2: A customer aged 12 pays 50.00" classname="RunCucumberTest" time="0.004">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 12 pays 50.00                 &amp#27;[90m# classpath:features/ticket_pricing.feature:30&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m12&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m50.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.3: A customer aged 13 pays 100.00" classname="RunCucumberTest" time="0.004">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 13 pays 100.00                &amp#27;[90m# classpath:features/ticket_pricing.feature:31&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m13&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.4: A customer aged 64 pays 100.00" classname="RunCucumberTest" time="0.004">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 64 pays 100.00                &amp#27;[90m# classpath:features/ticket_pricing.feature:32&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m64&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m100.00&amp#27;[22m&amp#27;[39m                                &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.5: A customer aged 65 pays 70.00" classname="RunCucumberTest" time="0.003">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 65 pays 70.00                 &amp#27;[90m# classpath:features/ticket_pricing.feature:33&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m65&amp#27;[22m&amp#27;[39m                                    &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m70.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #2.6: A customer aged 120 pays 70.00" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+@pricing @bva
+&amp#27;[1mScenario Outline:&amp#27;[22m A customer aged 120 pays 70.00                &amp#27;[90m# classpath:features/ticket_pricing.feature:34&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m120&amp#27;[22m&amp#27;[39m                                   &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe ticket costs &amp#27;[1m70.00&amp#27;[22m&amp#27;[39m                                 &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theTicketCosts(double)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1: Age -5 is rejected as invalid" classname="RunCucumberTest" time="0.005">
+    <system-out><![CDATA[
+@pricing
+&amp#27;[1mScenario Outline:&amp#27;[22m Age -5 is rejected as invalid                      &amp#27;[90m# classpath:features/ticket_pricing.feature:43&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m-5&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m      &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe purchase is rejected with the message &amp#27;[1m"Invalid age: -5"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.thePurchaseIsRejectedWithTheMessage(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2: Age -1 is rejected as invalid" classname="RunCucumberTest" time="0.002">
+    <system-out><![CDATA[
+@pricing
+&amp#27;[1mScenario Outline:&amp#27;[22m Age -1 is rejected as invalid                      &amp#27;[90m# classpath:features/ticket_pricing.feature:44&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m-1&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m      &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe purchase is rejected with the message &amp#27;[1m"Invalid age: -1"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.thePurchaseIsRejectedWithTheMessage(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3: Age 121 is rejected as invalid" classname="RunCucumberTest" time="0.003">
+    <system-out><![CDATA[
+@pricing
+&amp#27;[1mScenario Outline:&amp#27;[22m Age 121 is rejected as invalid                      &amp#27;[90m# classpath:features/ticket_pricing.feature:45&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m121&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m       &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe purchase is rejected with the message &amp#27;[1m"Invalid age: 121"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.thePurchaseIsRejectedWithTheMessage(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4: Age 150 is rejected as invalid" classname="RunCucumberTest" time="0.006">
+    <system-out><![CDATA[
+@pricing
+&amp#27;[1mScenario Outline:&amp#27;[22m Age 150 is rejected as invalid                      &amp#27;[90m# classpath:features/ticket_pricing.feature:46&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mGiven &amp#27;[22ma customer aged &amp#27;[1m150&amp#27;[22m&amp#27;[39m                                         &amp#27;[90m# com.cinema.steps.TicketPricingSteps.aCustomerAged(int)&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mWhen &amp#27;[22mthe customer buys a ticket for a Saturday evening show&amp#27;[39m       &amp#27;[90m# com.cinema.steps.TicketPricingSteps.theCustomerBuysATicketForASaturdayEveningShow()&amp#27;[39m
+  &amp#27;[32m✔&amp#27;[39m &amp#27;[32m&amp#27;[1mThen &amp#27;[22mthe purchase is rejected with the message &amp#27;[1m"Invalid age: 150"&amp#27;[22m&amp#27;[39m &amp#27;[90m# com.cinema.steps.TicketPricingSteps.thePurchaseIsRejectedWithTheMessage(java.lang.String)&amp#27;[39m
+]]></system-out>
+  </testcase>
+</testsuite>
