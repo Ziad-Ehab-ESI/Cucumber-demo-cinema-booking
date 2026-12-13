@@ -22,7 +22,7 @@ An IDE is optional. Everything runs from the command line.
 ### 2\. Get the code
 
 ```
-git clone <repository-url>
+git clone https://github.com/Ziad-Ehab-ESI/Cucumber-demo-cinema-booking
 cd cinema-booking
 ```
 
