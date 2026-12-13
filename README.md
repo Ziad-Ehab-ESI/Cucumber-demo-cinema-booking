@@ -138,5 +138,6 @@ We used an AI assistant, Claude (Anthropic), during this project. It guided our 
 
 ## Team
 
-Name A · Name B · Name C
+Ziad Ehab  ·  Marwan Abd El-moniem  ·  Omar El-Adham
+
 
